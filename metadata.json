@@ -1,0 +1,6 @@
+{
+  "name": "Recruitment OS",
+  "description": "Multi-tenant AI-powered recruitment, ATS, client CRM, vendor collaboration, and staffing finance SaaS platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
